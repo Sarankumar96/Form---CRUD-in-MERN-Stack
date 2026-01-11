@@ -1,0 +1,37 @@
+.addUser {
+  background-color: white;
+  width: 25%;
+  margin: 50px auto;
+  padding: 40px;
+  border-radius: 7px;
+  box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.065);
+}
+
+.addUserForm .inputGroup {
+  /* border: 2px solid black; */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.addUserForm .inputGroup input {
+  padding: 5px;
+  margin-top: 5px;
+  /* border-radius: 5px;  */
+  /* border-color: rgb(194, 185, 185); */
+}
+
+.addUserForm .inputGroup label {
+  font-weight: 600;
+}
+
+.addUser h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 30px;
+  font-weight: bold;
+  color: darkcyan;
+  text-transform: uppercase; 
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+}
